@@ -1,0 +1,231 @@
+/* 
+ Limpar formataçoes
+*/
+:root {
+    --fundo: #d4cbcbbb;
+    --principal-red: #263046;
+    --secundaria-red: rgb(43, 83, 216);
+    --black: #000;
+    --white: #fff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+/* Formataçoes genericas */
+body {
+    font-size: 16px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: var(--black);
+}
+
+h2 {
+    color: white;
+}
+
+h3 {
+    color: var(--secundaria-red);
+    background: var(--fundo);
+    padding: 5px;
+}
+
+/* Header */
+
+.title-name{
+    color: white;
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+
+.interface{
+    width: 100%;
+    margin: 0 auto;
+}
+
+.navegacao{
+    justify-content: center;
+    display: flex;
+}
+
+.navegacao li a{
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    font-weight: 600;
+    transition: .2s;
+    text-decoration: none;
+    font-size: 19px;
+
+}
+
+.navegacao li a:hover{
+    transform: scale(1.2);
+    color: white;
+}
+
+.flex{
+    display: flex;
+}
+
+header{
+    padding: 30px;
+}
+
+header a{
+    text-decoration: none;
+    display: inline-block;
+    /* para o trasnform funcionar, tem que ser inline-block */
+    transition: .2s; /* pra transiçao ser mais suave */    
+}
+
+header a:hover{
+    color: rgb(255, 255, 255);
+    transform: scale(1.05);/* da zoom da frase quando passarmos o mouse por cima */    
+    border-bottom: 1px solid white;
+}
+
+header nav ul{
+    list-style: none;   /* tirar a bolinha da lista */
+}
+
+header nav ul li{
+    display: inline-block;
+    padding: 0px 60px;
+}
+
+
+/* Conteudo */
+
+#content {
+    width: 1220px;
+    margin: 0 auto; 
+    padding: 15px;
+}
+
+#posts {
+    width: 860px;
+    float: left;
+}
+
+.post {
+    padding: 20px;
+    margin-bottom: 20px;
+    background: var(--white);
+    text-align: justify;
+}
+
+.data-post {
+    font-size: 17px;
+    border-bottom: 1px solid var(--principal-red);
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.img-post {
+    width: 820px;
+}
+
+.linha {
+    border-top: 1px solid black;
+}
+
+.cursos {
+    padding-bottom: 10px;
+}
+
+.cursos h2 {
+    color: black;
+    margin: 2px;
+}
+
+.cursos p {
+    font-size: 20px;
+    margin: 5px;    
+}
+
+.cursos ol li {
+    /* list-style: none; */
+    margin-left: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 3px 0px;
+}
+
+#link {
+    padding: 10px 0px 5px 0px;
+}
+
+a {
+    color: #2914a0;
+}
+
+.cursos a {
+    text-decoration: none;
+    position: absolute;
+    transition: transform 0.3s ease; /* Adiciona uma transição suave */
+}
+
+.cursos a:hover {
+    transform: translateY(-3px); /* Move o texto para cima */
+}
+
+
+
+#right-side {
+    width: 340px;
+    float: right;
+}
+
+.content-right {
+    background: var(--white);
+    padding: 10px;
+    margin-bottom: 836px;
+}
+
+.content-right1 {
+    background: var(--white);
+    padding: 10px;
+    margin-bottom: 502px;
+}
+
+.content-right1 p {
+    text-indent: 10px;
+    margin-top: 3px;
+}
+
+
+.content-right h3{
+    background-image: linear-gradient(to right, rgb(109, 134, 218), rgb(235, 235, 235));
+    color: white;
+    margin: 4px 0px;
+}
+
+
+.content-right1 h3{
+    background-image: linear-gradient(to right, rgb(109, 134, 218), rgb(235, 235, 235));
+    color: white;
+    margin: 4px 0px;
+}
+
+
+.post-right {
+    font-size: 13px;
+    padding: 5px;
+    border-bottom: 1px dotted #cccccc;
+}
+
+.post-right p {
+    font-size: 15px;
+}
+
+/* FOOTER */
+
+#footer {
+    clear: both;
+    text-align: center;
+    padding: 15px;
+    background: var(--white);
+    color: var(--secundaria-red);
+}
+

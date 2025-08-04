@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(0, 0, 0);
+}
+
+main{
+    padding: 20px 4%;
+}
+
+.title-name{
+    color: white;
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.interface{
+    width: 100%;
+    margin: 0 auto;
+}
+
+.navegacao{
+    justify-content: center;
+    display: flex;
+}
+
+.navegacao li a{
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    font-weight: 600;
+    transition: .2s;
+    text-decoration: none;
+    font-size: 19px;
+}
+
+.navegacao li a:hover{
+    transform: scale(1.2);
+    color: white;
+}
+
+.flex{
+    display: flex;
+}
+
+header{
+    padding: 30px;
+    border-bottom: 1px solid white;
+}
+
+header a{
+    text-decoration: none;
+    display: inline-block;
+    /* para o trasnform funcionar, tem que ser inline-block */
+    transition: .2s; /* pra transiçao ser mais suave */    
+}
+
+header a:hover{
+    color: rgb(255, 255, 255);
+    transform: scale(1.05);/* da zoom da frase quando passarmos o mouse por cima */    
+    border-bottom: 1px solid white;
+}
+
+header nav ul{
+    list-style: none;   /* tirar a bolinha da lista */
+}
+
+header nav ul li{
+    display: inline-block;
+    padding: 0px 60px;
+}
+/* fim do cabeçalho, o cabeçalho eu repeti em todas as pagginas */
+
+.sobre-mim {
+    color: white;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.section-topo{
+    padding: 40px 4%;
+}
+
+.section-topo .flex{
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+
+.section-topo .img{
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;
+}
+
+.section-topo .text h1{
+    color: white;
+    font-size: 40px;
+    padding-bottom: 7px;
+}
+
+.section-topo .text h2{
+    color: white;
+    font-size: 22px;
+}
+
+.section-topo .text2 h2{
+    color: white;
+    font-size: 22px;
+}
+
+.section-topo .imagem2{
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;
+}
+
+/* imagens */
+
+.box-central{
+    padding-bottom: 30px;
+    margin-top: 90px;
+}
+
+.box-central .linguagens {
+    color: white;
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.box-central .itens{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15rem;
+}
+
+.box-central .itens .box1{
+    color: white;
+}
+
+.box-central .itens .box1 p{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-top: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.box-central .itens .box2{
+    color: white;
+}
+
+.box-central .itens .box2 p{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-top: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.box-central .itens .box3{
+    color: white;
+}
+
+.box-central .itens .box3 p{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-top: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.box-central .itens .box4{
+    color: white;
+}
+
+.box-central .itens .box4 p{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-top: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+/* inicio do rodape, que eu tbm reutilizei o mesmo codigo */
+footer { 
+    background-color: #5044c0;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;  
+}
+
+.container p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.social-media {
+    list-style: none;
+    padding: 0;
+    margin: 0.6rem;
+    font-size: 1.3rem;
+}
+
+.social-media li {
+    display: inline-flex;
+    margin: 0 30px;
+}
+
+.social-media a {
+    color: #fff;
+    text-decoration: none; 
+    transition: 0.3s ease;
+}
+
+.social-media a:hover {
+    transform: scale(1.2);
+}
+
+
+
+
+
+
+
+
+
+/* para a animaçao funcionar a img tem qeu estar em um postion relative, absolute ou em outro menos no padrao */
+@keyframes flutuar{
+    0%{
+        top: 0;
+    }
+    100%{
+        top: 30px;
+    }
+}

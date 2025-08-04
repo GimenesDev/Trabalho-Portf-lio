@@ -1,0 +1,160 @@
+* { /* irei resetar todo os espaçamentos da pagina */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(0, 0, 0);
+    overflow: hidden;
+}
+
+main{
+    padding: 40px 4%;
+}
+
+.title-name{
+    color: white;
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.interface{
+    width: 100%;
+    margin: 0 auto;
+}
+
+.navegacao{
+    justify-content: center;
+    display: flex;
+}
+
+.navegacao li a{
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    font-weight: 600;
+    transition: .2s;
+    text-decoration: none;
+    font-size: 19px;
+    border-bottom: 1px solid white;
+}
+
+.navegacao li a:hover{
+    transform: scale(1.2);
+    color: #5044c0;
+}
+
+.flex{
+    display: flex; /* separar a imagem de um lado e a frase do outro */
+}
+
+header{
+    padding: 30px;
+}
+
+header a{
+    text-decoration: none; /* tira a marcaçao da lista  */
+    display: inline-block; /* para o trasnform funcionar, tem que ser inline-block */
+    transition: .2s; /* pra transiçao ser mais suave */
+}
+
+header a:hover{ /* quando o cursor passar por cima  */
+    color: rgb(255, 255, 255); 
+    transform: scale(1.05);/* da zoom da frase quando passarmos o mouse por cima */
+}
+
+header nav ul{
+    list-style: none;   /* tirar a bolinha da lista */
+}
+
+header nav ul li{
+    display: inline-block; /* ordenar os itens da lista um do lado do outro */
+    padding: 0px 60px; /* espaçamento entre os itens do cabeçalho (links) */
+}
+
+.section-topo{ /* box principal onde esta o conteudo  */
+    padding: 40px 4%;
+}
+
+.section-topo .flex{
+    justify-content: center;
+    align-items: center;
+    gap: 150px; /* espaçamento entre a frase e a imagem */
+}
+
+.section-topo .img{ /* esse codigo e pra fazer a imagem flutuar, uso em todos meus projetos */
+    position: relative; /* sempre tem que ficar em relative para que a imagem fique flutuando */
+    animation: flutuar 2s ease-in-out infinite alternate;
+    padding-bottom: 100px;
+}
+
+.section-topo .text h1{
+    color: white;
+    font-size: 40px;
+    padding-bottom: 10px;
+      /* line-height: 40px distancia entre as linhas */
+}
+
+.section-topo .text h2{
+    color: white;
+    font-size: 20px;
+}
+
+
+/* rodape */
+footer { 
+    background-color: #5044c0;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* passei os parametros do footer  */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;  
+}
+
+/* estilizei o paragrafo  */
+.container p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.social-media {
+    list-style: none; /* tirei os estilos da lista  */
+    padding: 0;
+    margin: 0.6rem;
+    font-size: 1.3rem;
+}
+
+.social-media li {
+    display: inline-flex;
+    margin: 0 30px;
+}
+
+.social-media a {
+    color: #fff;
+    text-decoration: none; 
+    transition: 0.3s ease;   
+}
+
+.social-media a:hover {
+    border-bottom: 3px solid #0e0a38;
+}
+
+.social-media a:hover {
+    transform: scale(1.2);
+}
+
+
+/* para a animaçao funcionar a img tem qeu estar em um postion relative, absolute ou em outro menos no padrao */
+@keyframes flutuar{
+    0%{
+        top: 0;
+    }
+    100%{
+        top: 30px;
+    }
+}

@@ -1,0 +1,417 @@
+/*Estilo Geral*/ 
+
+@charset "UTF-8";
+
+:root {
+   
+    --cor0: #050505;
+    --cor1: #5D5D81;
+    --cor2: #CFCFCD;
+    --cor3: #FF5D73;
+    --cor4: #E71D36;
+    --cor5: #063d1e;
+    --white: #fff;
+
+    --fonte-padrao: arial, verdana, helvetica, sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif ;
+}
+
+
+body{
+    background-color: var(--cor0);
+    /* height: 100vh; */
+    overflow-x: hidden;
+}
+
+header{
+    background-color: var(--white);
+    margin: 0px;
+    padding: 0px;
+}
+
+ main{
+    padding-bottom: 20%;
+ }
+
+.interface .logo .img{ 
+    height: 170px;
+    width: 200px;
+}
+
+.logo-flex{
+    display: none;
+}
+
+.titulo{
+    font-size: 1em;
+    color: var(--cor0);
+    font-weight: 300;
+}
+
+.interface{
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.menu-desktop .li a{
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    transition: .2s;
+    font-weight: 500;
+    font-size: 1.2em;
+}
+
+.menu-desktop .li a:hover{
+    transform: scale(1.2);
+    color: rgb(255, 255, 255);
+}
+
+.flex{
+    display: flex;
+}
+
+
+.btn-contato button{
+    background-color: var(--white);
+    cursor: pointer;
+    /* display: inline-block;  */
+    transition: .2s;
+    border: 0px;
+
+} 
+
+.btn-contato button img{
+    width: 60px;
+    height: 60px;
+}
+
+.btn-contato button:hover{
+        /* zoom e ajuste na leveza do zoon quando passar o mouse no botao */
+        transform: scale(1.05);
+       
+}
+/* ESTILO DO CABEÇALHO */
+
+header{
+    padding: 0px;
+}
+
+header > .interface{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a{
+    color: #050505;
+    text-decoration: none;
+    display: inline-block;
+    /* para o trasnform funcionar, tem que ser inline-block */
+    transition: .2s; /* pra transiçao ser mais suave */
+}
+
+header a:hover{
+    color: #050505;
+    transform: scale(1.05);/* da zoom dad frase quando passarmos o mouse por cima */
+   
+    /* para ficar com o trasnfrom */
+}
+
+header nav ul{
+    list-style-type: none;
+    display: none;
+}
+
+
+
+
+/* ESTILO DO TOPO DO SITE */
+
+
+section.topo-do-site{
+    padding: 40px 4%;
+    
+}
+
+section.topo-do-site .flex{
+    align-items: center;
+    justify-content: center;
+    gap: 130px; /* espaçamento entre os itens */
+}
+
+.topo-do-site .txt-topo-site h1{
+    color: aliceblue;
+    font-size: 32px;
+    line-height: 40px /* dsitanci entre as linhas */
+}
+
+.topo-do-site h1 span{
+    color: rgb(12, 12, 236);
+    font-size: 50px;
+}
+
+.topo-do-site .txt-topo-site p{
+    color: aliceblue;
+    margin: 40px 0px;
+}
+
+.topo-do-site .img-topo-site{
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;
+    padding-top: 50px;
+}
+
+.media-query{
+    display: none;
+}
+
+.frase{
+    color: white;
+    padding-top: 20px;
+    text-indent: 10px;
+}
+
+footer{
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    bottom: 0%;
+    width: 100%;
+    height: 12%;
+    border-top: 1px solid white;
+} 
+
+
+a{
+    text-decoration: none;
+    color: inherit;
+    color: var(--white);
+}
+
+a:visited{
+    color: black;
+}
+
+
+footer a{
+    color: var(--white);
+}
+
+footer a:visited{
+    color: var(--white);
+}
+.contatos{
+    padding-bottom: 15px;
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+}
+
+footer .social{    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding-bottom: 2px; */
+}
+
+footer .social-itens{     
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 70px;
+    
+}
+
+footer .social-itens ul li .item {
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 450;
+    font-size: 19px;
+    transition: .2s;
+}
+
+
+
+footer .social-itens .item:hover{
+    transform: scale(1.2);
+    font-size: 500;     
+}
+
+/* footer .social-itens .item a:hover{
+    color: white;
+} */
+
+
+
+
+
+
+
+/* para a animaçao funcionar a img tem qeu estar em um postion relative, absolute ou em outro menos no padrao */
+@keyframes flutuar{
+    0%{
+        top: 0;
+    }
+    100%{
+        top: 30px;
+    }
+}
+
+@media screen and (max-width: 1020px) {
+
+        .titulo{
+            display: none;
+        }
+        .flex{
+            flex-direction: column-reverse;
+        }
+
+        .logo{
+            display: none;
+        }
+
+        .logo-flex{
+            display: flex;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .logo-flex img{
+            width: 200px;
+            height: 200px;
+        }
+        .btn-contato{
+            display: none;
+        }
+        
+
+        header{
+            padding: 0px;
+        }
+
+        .btn-contato button{
+            margin-right: 20px;
+            border: 0px;
+            /* display: none; */
+        
+        } 
+
+        .btn-contato button img{
+            width: 40px;
+            height: 40px;
+            display: none;
+        }
+
+        .lista{
+              justify-content: center;
+              display: flex;
+              text-align: center;
+              /* background-image: linear-gradient(to bottom, var(--white), var(--cor2)); */
+              padding-bottom: 5px;
+              color: #050505;
+        }
+
+        .lista a:visited{
+            color: black;
+        }
+       
+
+        nav .lista li{
+            padding: 0px 40px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .nav a{
+        color: var(--cor0);
+        font-size: 1.3em;
+        text-decoration: none;
+        transition: 0.4s;
+}
+        section .txt-topo-site h1{
+            display: flex;
+            text-align: center;
+            justify-content: center;
+        }
+        section.topo-do-site{
+            padding: 0px;
+            
+        }
+
+        .img-topo-site{
+            width: 100%;
+        }
+
+        .subtitulo{
+            color: var(--white);
+            font-size: 1.2rem;
+            text-align: center;
+            
+        }
+
+        section.topo-do-site .flex{
+            gap: 40px; /* espaçamento entre os itens */
+        }
+        section.topo-do-site{
+            padding: 20px 8%;
+        }
+
+        .frase{
+            padding-top: 40px;
+        }
+            
+        
+        footer{
+                position: relative;
+            }
+
+        .social .social-itens{
+            display: none;
+        }
+
+        .contatos{
+            padding-top: 40px;
+            padding-bottom: 10px;
+            font-size: 17px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(255, 255, 255);
+            
+            /* display: none; */
+        }
+
+        .contatos h3{
+            text-shadow: 1px 1px 8px rgba(255, 255, 255, 0.603);
+        }
+
+        .media-query{
+           display: flex;
+           padding-bottom: 20px;
+        }
+
+        .container{
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .media-query .container img{
+            padding: 0px 20px;
+            width: 100%;
+            margin: 0;
+            transition: transform 0.3s ease;
+        }
+
+        .media-query .container a:hover{
+            transform: scale(1.1);
+        }
+
+ }
+
+
